@@ -1,0 +1,31 @@
+{
+  "name": "@genvid/render-workers",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/compositor.js",
+  "types": "dist/compositor.d.ts",
+  "exports": {
+    ".": {
+      "require": "./dist/compositor.js",
+      "import": "./dist/compositor.js",
+      "types": "./dist/compositor.d.ts"
+    },
+    "./package.json": "./package.json",
+    "./tts.py": "./tts.py",
+    "./align.py": "./align.py"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@genvid/schemas": "workspace:*",
+    "@types/fluent-ffmpeg": "^2.1.28",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "fluent-ffmpeg": "^2.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
